@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resources - StudentHub</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🎓 StudentHub</h1>
+                <p class="tagline" data-key="tagline">Your Student Hub</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" data-key="nav-home">Home</a></li>
+                    <li><a href="resources.html" class="active" data-key="nav-resources">Resources</a></li>
+                    <li><a href="news.html" data-key="nav-news">News</a></li>
+                    <li><a href="about.html" data-key="nav-about">About</a></li>
+                    <li><a href="contact.html" data-key="nav-contact">Contact</a></li>
+                </ul>
+                <div class="lang-toggle">
+                    <button id="lang-en" class="active">EN</button>
+                    <button id="lang-ru">RU</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="container">
+            <h1 data-key="resources-title">📚 Student Resources</h1>
+            <p data-key="resources-desc">Find free PDF guides, video tutorials, and useful links for your studies.</p>
+
+            <!-- ===== PROGRAMMING LANGUAGES SECTION ===== -->
+            <div class="resource-section">
+                <h2 class="resource-section-title">💻 Programming Languages</h2>
+                <div class="resource-grid">
+
+                    <!-- Python -->
+                    <div class="resource-item">
+                        <div class="resource-icon">🐍</div>
+                        <h3 data-key="res-python-title">Python Programming</h3>
+                        <p data-key="res-python-desc">Learn Python from beginner to advanced with free resources.</p>
+                        <div class="resource-links">
+                            <a href="https://www.youtube.com/@BroCodez" target="_blank" class="btn-small">🎥 Bro Code</a>
+                            <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="btn-small">🎥 freeCodeCamp</a>
+                            <a href="https://lnkd.in/drHVe5jF" target="_blank" class="btn-small">📥 Python Crash Course (PDF)</a>
+                            <a href="https://www.w3schools.com/python/" target="_blank" class="btn-small">🌐 W3Schools</a>
+                        </div>
+                    </div>
+
+                    <!-- HTML & CSS -->
+                    <div class="resource-item">
+                        <div class="resource-icon">🌐</div>
+                        <h3 data-key="res-html-title">HTML &amp; CSS</h3>
+                        <p data-key="res-html-desc">Build beautiful websites with HTML and CSS.</p>
+                        <div class="resource-links">
+                            <a href="https://www.youtube.com/@BroCodez" target="_blank" class="btn-small">🎥 Bro Code</a>
+                            <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="btn-small">🎥 freeCodeCamp</a>
+                            <a href="https://sipb.mit.edu/iap/webdesign/course_materials/" target="_blank" class="btn-small">📥 MIT HTML/CSS Notes</a>
+                            <a href="https://www.w3schools.com/html/" target="_blank" class="btn-small">🌐 W3Schools</a>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="resource-item">
+                        <div class="resource-icon">⚡</div>
+                        <h3 data-key="res-js-title">JavaScript</h3>
+                        <p data-key="res-js-desc">Make websites interactive with JavaScript.</p>
+                        <div class="resource-links">
+                            <a href="https://www.youtube.com/@BroCodez" target="_blank" class="btn-small">🎥 Bro Code</a>
+                            <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="btn-small">🎥 freeCodeCamp</a>
+                            <a href="https://github.com/Thwarted-Pentester/JavaScript-Basics/blob/main/Javascript%20Basics.pdf" target="_blank" class="btn-small">📥 JavaScript Basics (PDF)</a>
+                            <a href="https://www.w3schools.com/js/" target="_blank" class="btn-small">🌐 W3Schools</a>
+                        </div>
+                    </div>
+
+                    <!-- C Programming -->
+                    <div class="resource-item">
+                        <div class="resource-icon">🔵</div>
+                        <h3 data-key="res-c-title">C Programming</h3>
+                        <p data-key="res-c-desc">Learn C language for system programming and embedded systems.</p>
+                        <div class="resource-links">
+                            <a href="https://www.youtube.com/@BroCodez" target="_blank" class="btn-small">🎥 Bro Code</a>
+                            <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="btn-small">🎥 freeCodeCamp</a>
+                            <a href="https://cs.stanford.edu/people/nick/compdocs/Essential_C.pdf" target="_blank" class="btn-small">📥 Essential C (Stanford)</a>
+                            <a href="https://www.w3schools.com/c/" target="_blank" class="btn-small">🌐 W3Schools</a>
+                        </div>
+                    </div>
+
+                    <!-- C++ -->
+                    <div class="resource-item">
+                        <div class="resource-icon">🟣</div>
+                        <h3 data-key="res-cpp-title">C++ Programming</h3>
+                        <p data-key="res-cpp-desc">Learn C++ for game development and high-performance applications.</p>
+                        <div class="resource-links">
+                            <a href="https://www.youtube.com/@BroCodez" target="_blank" class="btn-small">🎥 Bro Code</a>
+                            <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="btn-small">🎥 freeCodeCamp</a>
+                            <a href="https://cs.stanford.edu/people/nick/compdocs/Essential_C++.pdf" target="_blank" class="btn-small">📥 Essential C++ (Stanford)</a>
+                            <a href="https://www.w3schools.com/cpp/" target="_blank" class="btn-small">🌐 W3Schools</a>
+                        </div>
+                    </div>
+
+                    <!-- Java -->
+                    <div class="resource-item">
+                        <div class="resource-icon">☕</div>
+                        <h3 data-key="res-java-title">Java Programming</h3>
+                        <p data-key="res-java-desc">Learn Java for Android, enterprise, and backend development.</p>
+                        <div class="resource-links">
+                            <a href="https://www.youtube.com/@BroCodez" target="_blank" class="btn-small">🎥 Bro Code</a>
+                            <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="btn-small">🎥 freeCodeCamp</a>
+                            <a href="https://upload.wikimedia.org/wikibooks/en/9/9b/Java_Programming.pdf" target="_blank" class="btn-small">📥 Java Programming (PDF)</a>
+                            <a href="https://www.w3schools.com/java/" target="_blank" class="btn-small">🌐 W3Schools</a>
+                        </div>
+                    </div>
+
+                    <!-- SQL -->
+                    <div class="resource-item">
+                        <div class="resource-icon">🗄️</div>
+                        <h3 data-key="res-sql-title">SQL Database</h3>
+                        <p data-key="res-sql-desc">Learn SQL for database management and queries.</p>
+                        <div class="resource-links">
+                            <a href="https://www.youtube.com/results?search_query=sql+tutorial+bro+code" target="_blank" class="btn-small">🎥 Bro Code</a>
+                            <a href="https://www.youtube.com/@freecodecamp" target="_blank" class="btn-small">🎥 freeCodeCamp</a>
+                            <a href="https://365datascience.com/resources-center/course-notes/sql-notes-basics-1/" target="_blank" class="btn-small">📥 SQL Basics (PDF)</a>
+                            <a href="https://www.w3schools.com/sql/" target="_blank" class="btn-small">🌐 W3Schools</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ===== STUDY TOOLS & WEBSITES ===== -->
+            <div class="resource-section">
+                <h2 class="resource-section-title">🛠️ Study Tools & Websites</h2>
+                <div class="resource-grid">
+                    <div class="resource-item">
+                        <div class="resource-icon">🧠</div>
+                        <h3>Khan Academy</h3>
+                        <p>Free courses in Math, Science, Programming, and more.</p>
+                        <div class="resource-links">
+                            <a href="https://www.khanacademy.org/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">💻</div>
+                        <h3>GitHub</h3>
+                        <p>Host and share code, collaborate on projects.</p>
+                        <div class="resource-links">
+                            <a href="https://github.com/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">🧩</div>
+                        <h3>Stack Overflow</h3>
+                        <p>Ask questions and get help with coding problems.</p>
+                        <div class="resource-links">
+                            <a href="https://stackoverflow.com/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📖</div>
+                        <h3>OpenStax</h3>
+                        <p>Free, peer-reviewed textbooks for college students.</p>
+                        <div class="resource-links">
+                            <a href="https://openstax.org/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">🎓</div>
+                        <h3>Coursera</h3>
+                        <p>Free and paid courses from top universities.</p>
+                        <div class="resource-links">
+                            <a href="https://www.coursera.org/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📚</div>
+                        <h3>Library Genesis</h3>
+                        <p>Free access to millions of academic books and articles.</p>
+                        <div class="resource-links">
+                            <a href="https://libgen.is/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== RUSSIAN RESOURCES ===== -->
+            <div class="resource-section">
+                <h2 class="resource-section-title">🇷🇺 Russian Academic Resources</h2>
+                <div class="resource-grid">
+                    <div class="resource-item">
+                        <div class="resource-icon">📚</div>
+                        <h3>ЛитРес</h3>
+                        <p>Russian e-book platform with academic books and textbooks.</p>
+                        <div class="resource-links">
+                            <a href="https://www.litres.ru/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">🔬</div>
+                        <h3>КиберЛенинка</h3>
+                        <p>Russian scientific articles and academic papers.</p>
+                        <div class="resource-links">
+                            <a href="https://cyberleninka.ru/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📖</div>
+                        <h3>СПбПУ Библиотека</h3>
+                        <p>SPbPU Library portal. Access university resources.</p>
+                        <div class="resource-links">
+                            <a href="https://library.spbstu.ru/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">🌐</div>
+                        <h3>eLibrary.ru</h3>
+                        <p>Russian scientific electronic library.</p>
+                        <div class="resource-links">
+                            <a href="https://elibrary.ru/" target="_blank" class="btn-small">🌐 Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p data-key="footer-1">© 2026 StudentHub. All rights reserved.</p>
+            <p data-key="footer-2">Built with ❤️ for students everywhere.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

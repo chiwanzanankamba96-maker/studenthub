@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudentHub - Your Student Hub</title>
+    
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- ====== HEADER / NAVIGATION ====== -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🎓 StudentHub</h1>
+                <p class="tagline" data-key="tagline">Your Student Hub</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active" data-key="nav-home">Home</a></li>
+                    <li><a href="resources.html" data-key="nav-resources">Resources</a></li>
+                    <li><a href="news.html" data-key="nav-news">News</a></li>
+                    <li><a href="about.html" data-key="nav-about">About</a></li>
+                    <li><a href="contact.html" data-key="nav-contact">Contact</a></li>
+                </ul>
+                <!-- Language Toggle -->
+                <div class="lang-toggle">
+                    <button id="lang-en" class="active">EN</button>
+                    <button id="lang-ru">RU</button>
+                </div>
+                <!-- Hamburger icon for mobile -->
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ====== HERO SECTION ====== -->
+    <section class="hero">
+        <div class="container">
+            <h2 data-key="hero-title">Welcome to StudentHub</h2>
+            <p data-key="hero-desc">Your go-to platform for study resources, news, and student life tips.</p>
+            <a href="resources.html" class="btn" data-key="hero-btn">Explore Resources</a>
+        </div>
+    </section>
+
+    <!-- ====== QUICK LINKS ====== -->
+    <section class="quick-links">
+        <div class="container">
+            <h2 data-key="quick-title">Quick Access</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>📚 <span data-key="card-resources">Resources</span></h3>
+                    <p data-key="card-resources-desc">Study guides, notes, and useful links for students.</p>
+                    <a href="resources.html" data-key="card-view">View →</a>
+                </div>
+                <div class="card">
+                    <h3>📰 <span data-key="card-news">News</span></h3>
+                    <p data-key="card-news-desc">Latest student news, events, and announcements.</p>
+                    <a href="news.html" data-key="card-view">View →</a>
+                </div>
+                <div class="card">
+                    <h3>📬 <span data-key="card-contact">Contact</span></h3>
+                    <p data-key="card-contact-desc">Reach out to us anytime for support.</p>
+                    <a href="contact.html" data-key="card-view">View →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== LATEST NEWS ====== -->
+    <section class="latest-news">
+        <div class="container">
+            <h2 data-key="news-title">Latest News</h2>
+            <ul>
+                <li><span>July 1, 2026</span> – <span data-key="news-1">5 Study Tips for Exam Success</span></li>
+                <li><span>June 28, 2026</span> – <span data-key="news-2">New Student Community Forum Launched!</span></li>
+                <li><span>June 25, 2026</span> – <span data-key="news-3">Free Online Courses for Summer Break</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer>
+        <div class="container">
+            <p data-key="footer-1">© 2026 StudentHub. All rights reserved.</p>
+            <p data-key="footer-2">Built with ❤️ for students everywhere.</p>
+        </div>
+    </footer>
+
+    <!-- Link to JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
