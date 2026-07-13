@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - StudentHub</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🎓 StudentHub</h1>
+                <p class="tagline" data-key="tagline">Your Student Hub</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" data-key="nav-home">Home</a></li>
+                    <li><a href="resources.html" data-key="nav-resources">Resources</a></li>
+                    <li><a href="news.html" data-key="nav-news">News</a></li>
+                    <li><a href="about.html" data-key="nav-about">About</a></li>
+                    <li><a href="contact.html" class="active" data-key="nav-contact">Contact</a></li>
+                </ul>
+                <div class="lang-toggle">
+                    <button id="lang-en" class="active">EN</button>
+                    <button id="lang-ru">RU</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="container">
+            <h1 data-key="contact-title">📬 Contact Us</h1>
+            <p data-key="contact-desc">Have questions or feedback? We'd love to hear from you!</p>
+
+            <div class="contact-wrapper">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <label for="name" data-key="form-name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required />
+
+                        <label for="email" data-key="form-email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required />
+
+                        <label for="subject" data-key="form-subject">Subject</label>
+                        <select id="subject">
+                            <option value="general" data-key="form-subject-general">General Inquiry</option>
+                            <option value="resources" data-key="form-subject-resources">Resources Help</option>
+                            <option value="feedback" data-key="form-subject-feedback">Feedback</option>
+                            <option value="other" data-key="form-subject-other">Other</option>
+                        </select>
+
+                        <label for="message" data-key="form-message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+                        <button type="submit" class="btn" data-key="form-submit">Send Message</button>
+                    </form>
+                    <p id="form-success" style="display:none; color: #E85D75; margin-top: 15px; font-weight: 600;" data-key="form-success-msg">✅ Your message has been sent! We'll get back to you soon.</p>
+                </div>
+
+                <div class="contact-info">
+                    <h3 data-key="contact-info-title">Get in Touch</h3>
+                    <p>📧 <span data-key="contact-email">Email:</span> chiwanzanankamba17@gmail.com</p>
+                    <p>📞 <span data-key="contact-phone">Phone:</span> +7 911 125 3341</p>
+                    <p>📍 <span data-key="contact-address">Address:</span> <span data-key="contact-address-text">Grazhdansky Prospekt 28, Saint Petersburg, Russia</span></p>
+                    <p data-key="contact-hours">🕐 Available: Monday - Friday, 9AM - 6PM</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p data-key="footer-1">© 2026 StudentHub. All rights reserved.</p>
+            <p data-key="footer-2">Built with ❤️ for students everywhere.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+    <script>
+        // ===== CONTACT FORM SUBMIT =====
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('form-success').style.display = 'block';
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
